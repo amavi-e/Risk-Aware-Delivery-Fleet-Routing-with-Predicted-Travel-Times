@@ -57,8 +57,7 @@ def plot_convergence(hist_rob, hist_det, hist_rs, budget, nn_fit=None):
     rs_final = np.mean([h[-1] for h in hist_rs])
     ax.set(xlabel="Fitness evaluations", ylabel="Best fitness so far (GBP)", ylim=(550, 1000),
            title="GA convergence (mean and min-max of 5 seeds)", xlim=(0, budget))
-    ax.text(budget * 0.98, 985, f"Random search, same budget: GBP {rs_final:,.0f} (off scale)",
-            ha="right", va="top", fontsize=7, color=COLORS[1])
+    ax.plot([], [], " ", label=f"Random search, same budget:\nGBP {rs_final:,.0f} (off scale)")
     ax.legend(frameon=False, fontsize=7, loc="center right")
     return _save(fig, "fig_convergence.png")
 
@@ -175,7 +174,17 @@ def folium_map(inst, routes, path):
         import folium
     except ImportError:
         return None
-    m = folium.Map(location=[inst.lat.mean(), inst.lon.mean()], zoom_start=13, tiles="OpenStreetMap")
+    # Tile servers that also work when the HTML file is opened straight from disk
+    # (OpenStreetMap's own servers block requests from file:// pages).
+    m = folium.Map(location=[inst.lat.mean(), inst.lon.mean()], zoom_start=13, tiles=None)
+    folium.TileLayer(
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Esri, HERE, Garmin, OpenStreetMap contributors",
+        name="Esri street map").add_to(m)
+    folium.TileLayer(
+        tiles="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+        attr="&copy; OpenStreetMap contributors &copy; CARTO", subdomains="abcd",
+        name="CARTO light").add_to(m)
     folium.Marker([inst.lat[0], inst.lon[0]], tooltip="Depot",
                   icon=folium.Icon(color="black", icon="home")).add_to(m)
     for k, r in enumerate([r for r in routes if r]):
@@ -186,5 +195,6 @@ def folium_map(inst, routes, path):
             folium.CircleMarker([inst.lat[c], inst.lon[c]], radius=5, color=COLORS[k], fill=True,
                                 tooltip=f"Van {k+1} stop {i+1}: customer {c}, demand {inst.demand[c]}, "
                                         f"window {int(inst.tw_open[c]//60)}:00-{int(inst.tw_close[c]//60)}:00").add_to(m)
+    folium.LayerControl().add_to(m)
     m.save(path)
     return path
