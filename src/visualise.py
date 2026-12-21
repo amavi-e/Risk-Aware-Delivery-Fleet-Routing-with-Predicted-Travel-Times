@@ -180,11 +180,7 @@ def folium_map(inst, routes, path):
     folium.TileLayer(
         tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
         attr="Tiles &copy; Esri &mdash; Esri, HERE, Garmin, OpenStreetMap contributors",
-        name="Esri street map").add_to(m)
-    folium.TileLayer(
-        tiles="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
-        attr="&copy; OpenStreetMap contributors &copy; CARTO", subdomains="abcd",
-        name="CARTO light").add_to(m)
+        name="Esri street map", show=True).add_to(m)
     folium.Marker([inst.lat[0], inst.lon[0]], tooltip="Depot",
                   icon=folium.Icon(color="black", icon="home")).add_to(m)
     for k, r in enumerate([r for r in routes if r]):
@@ -195,6 +191,5 @@ def folium_map(inst, routes, path):
             folium.CircleMarker([inst.lat[c], inst.lon[c]], radius=5, color=COLORS[k], fill=True,
                                 tooltip=f"Van {k+1} stop {i+1}: customer {c}, demand {inst.demand[c]}, "
                                         f"window {int(inst.tw_open[c]//60)}:00-{int(inst.tw_close[c]//60)}:00").add_to(m)
-    folium.LayerControl().add_to(m)
     m.save(path)
     return path
