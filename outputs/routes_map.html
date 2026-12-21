@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d293b03f086ceb56bd826b8ebf4c859a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d293b03f086ceb56bd826b8ebf4c859a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d293b03f086ceb56bd826b8ebf4c859a = L.map(
+                "map_d293b03f086ceb56bd826b8ebf4c859a",
+                {
+                    center: [40.757461333333325, -73.98040831372549],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_905ee8ee63b4619e0b545d7fff39fd80 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_905ee8ee63b4619e0b545d7fff39fd80.addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            var marker_37645d7d28f0516f2c75df4150ec9a76 = L.marker(
+                [40.7465, -74.0014],
+                {
+}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            var icon_23324c9726c0b9e33812973e210cc727 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_37645d7d28f0516f2c75df4150ec9a76.bindTooltip(
+                `<div>
+                     Depot
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_37645d7d28f0516f2c75df4150ec9a76.setIcon(icon_23324c9726c0b9e33812973e210cc727);
+            
+    
+            var poly_line_13d0be3b98729514ca888964481ff0ae = L.polyline(
+                [[40.7465, -74.0014], [40.748852, -73.988289], [40.75161, -73.985779], [40.764671, -73.973488], [40.760571, -73.964531], [40.768639, -73.949875], [40.776154, -73.949806], [40.7873, -73.970024], [40.783508, -73.978561], [40.784016, -73.980049], [40.775677, -73.987762], [40.7465, -74.0014]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            poly_line_13d0be3b98729514ca888964481ff0ae.bindTooltip(
+                `<div>
+                     Van 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cd16ff35aebe02217253fe5c31a6d2d6 = L.circleMarker(
+                [40.748852, -73.988289],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_cd16ff35aebe02217253fe5c31a6d2d6.bindTooltip(
+                `<div>
+                     Van 1 stop 1: customer 44, demand 1, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f1238f4c3e3bef73578caa521f1d5a4 = L.circleMarker(
+                [40.75161, -73.985779],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_5f1238f4c3e3bef73578caa521f1d5a4.bindTooltip(
+                `<div>
+                     Van 1 stop 2: customer 40, demand 8, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6dc04c483801d139179b6439309319b = L.circleMarker(
+                [40.764671, -73.973488],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_d6dc04c483801d139179b6439309319b.bindTooltip(
+                `<div>
+                     Van 1 stop 3: customer 4, demand 6, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_110325f99ed003c4f89aa58eb6c544a8 = L.circleMarker(
+                [40.760571, -73.964531],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_110325f99ed003c4f89aa58eb6c544a8.bindTooltip(
+                `<div>
+                     Van 1 stop 4: customer 15, demand 7, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_deee30a966ff5dd0af537bae164d36c2 = L.circleMarker(
+                [40.768639, -73.949875],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_deee30a966ff5dd0af537bae164d36c2.bindTooltip(
+                `<div>
+                     Van 1 stop 5: customer 1, demand 7, window 10:00-12:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_20ac8fbb053cea88af1ae0418b742c9b = L.circleMarker(
+                [40.776154, -73.949806],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_20ac8fbb053cea88af1ae0418b742c9b.bindTooltip(
+                `<div>
+                     Van 1 stop 6: customer 45, demand 3, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0bc3c1deee2e28b6774d9393c90d536 = L.circleMarker(
+                [40.7873, -73.970024],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_e0bc3c1deee2e28b6774d9393c90d536.bindTooltip(
+                `<div>
+                     Van 1 stop 7: customer 6, demand 1, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d47620e1f9e1f94d5321503d57fbca20 = L.circleMarker(
+                [40.783508, -73.978561],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_d47620e1f9e1f94d5321503d57fbca20.bindTooltip(
+                `<div>
+                     Van 1 stop 8: customer 11, demand 3, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0efdd124e6d8a8529f456745bc51732c = L.circleMarker(
+                [40.784016, -73.980049],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_0efdd124e6d8a8529f456745bc51732c.bindTooltip(
+                `<div>
+                     Van 1 stop 9: customer 22, demand 4, window 11:00-13:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c23eb156e434eb21ed72d315e8b9526c = L.circleMarker(
+                [40.775677, -73.987762],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_c23eb156e434eb21ed72d315e8b9526c.bindTooltip(
+                `<div>
+                     Van 1 stop 10: customer 36, demand 7, window 10:00-12:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_acc2ebb44d62535ded408aba0f01281d = L.polyline(
+                [[40.7465, -74.0014], [40.752144, -74.004654], [40.749634, -73.991936], [40.744488, -73.992729], [40.74382, -73.983253], [40.748203, -73.97113], [40.7465, -74.0014]],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            poly_line_acc2ebb44d62535ded408aba0f01281d.bindTooltip(
+                `<div>
+                     Van 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8e8020132e904d1d997a9d04b11b8fd = L.circleMarker(
+                [40.752144, -74.004654],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_e8e8020132e904d1d997a9d04b11b8fd.bindTooltip(
+                `<div>
+                     Van 2 stop 1: customer 27, demand 6, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_35c1442dbfe0c1b7643b50a50e4c7dd2 = L.circleMarker(
+                [40.749634, -73.991936],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_35c1442dbfe0c1b7643b50a50e4c7dd2.bindTooltip(
+                `<div>
+                     Van 2 stop 2: customer 38, demand 4, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ecc260db46199eef03258937eecfb0af = L.circleMarker(
+                [40.744488, -73.992729],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_ecc260db46199eef03258937eecfb0af.bindTooltip(
+                `<div>
+                     Van 2 stop 3: customer 10, demand 5, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_263c8c809a9c5d45b5439cd579d54221 = L.circleMarker(
+                [40.74382, -73.983253],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_263c8c809a9c5d45b5439cd579d54221.bindTooltip(
+                `<div>
+                     Van 2 stop 4: customer 21, demand 5, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1bd85153c31e90edcd8db905a6aa60a = L.circleMarker(
+                [40.748203, -73.97113],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_a1bd85153c31e90edcd8db905a6aa60a.bindTooltip(
+                `<div>
+                     Van 2 stop 5: customer 23, demand 5, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_431173a8fcc0212c927ccc61b56cc693 = L.polyline(
+                [[40.7465, -74.0014], [40.734531, -74.004601], [40.736206, -73.993835], [40.743446, -73.997818], [40.746662, -73.98381], [40.745224, -73.984955], [40.752636, -73.97847], [40.779327, -73.953857], [40.778255, -73.954407], [40.758137, -73.983521], [40.762642, -73.973366], [40.76339, -73.967155], [40.764114, -73.955666], [40.737038, -73.981506], [40.7465, -74.0014]],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            poly_line_431173a8fcc0212c927ccc61b56cc693.bindTooltip(
+                `<div>
+                     Van 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ca19b026d6a612c93ff46fb88caf652 = L.circleMarker(
+                [40.734531, -74.004601],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_9ca19b026d6a612c93ff46fb88caf652.bindTooltip(
+                `<div>
+                     Van 3 stop 1: customer 41, demand 2, window 10:00-12:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_860b401372f6b5d47de16713653b582d = L.circleMarker(
+                [40.736206, -73.993835],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_860b401372f6b5d47de16713653b582d.bindTooltip(
+                `<div>
+                     Van 3 stop 2: customer 24, demand 4, window 10:00-12:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15db3615bb00f217c6ad46b8ecad7e5b = L.circleMarker(
+                [40.743446, -73.997818],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_15db3615bb00f217c6ad46b8ecad7e5b.bindTooltip(
+                `<div>
+                     Van 3 stop 3: customer 33, demand 2, window 10:00-12:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c82baffb52ee987b99e4f0808162e03 = L.circleMarker(
+                [40.746662, -73.98381],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_8c82baffb52ee987b99e4f0808162e03.bindTooltip(
+                `<div>
+                     Van 3 stop 4: customer 42, demand 1, window 9:00-11:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff357ee29124192a7e557573a8f261c9 = L.circleMarker(
+                [40.745224, -73.984955],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_ff357ee29124192a7e557573a8f261c9.bindTooltip(
+                `<div>
+                     Van 3 stop 5: customer 28, demand 8, window 11:00-13:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_899abb38db22c9642fd5aacc08a832d2 = L.circleMarker(
+                [40.752636, -73.97847],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_899abb38db22c9642fd5aacc08a832d2.bindTooltip(
+                `<div>
+                     Van 3 stop 6: customer 12, demand 2, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8cd9c91cfe65e1aa4679dfd6da404d2 = L.circleMarker(
+                [40.779327, -73.953857],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_d8cd9c91cfe65e1aa4679dfd6da404d2.bindTooltip(
+                `<div>
+                     Van 3 stop 7: customer 47, demand 7, window 11:00-13:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aaf664e0c44f7bb69b3348c64910f181 = L.circleMarker(
+                [40.778255, -73.954407],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_aaf664e0c44f7bb69b3348c64910f181.bindTooltip(
+                `<div>
+                     Van 3 stop 8: customer 31, demand 4, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_919be893760ea3d79fcdd34350de627b = L.circleMarker(
+                [40.758137, -73.983521],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_919be893760ea3d79fcdd34350de627b.bindTooltip(
+                `<div>
+                     Van 3 stop 9: customer 26, demand 5, window 12:00-14:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dae645fcce859b312b71ed7c1f4a6b6b = L.circleMarker(
+                [40.762642, -73.973366],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_dae645fcce859b312b71ed7c1f4a6b6b.bindTooltip(
+                `<div>
+                     Van 3 stop 10: customer 46, demand 4, window 12:00-14:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2210fa5466de173a45681b876ea8bde5 = L.circleMarker(
+                [40.76339, -73.967155],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_2210fa5466de173a45681b876ea8bde5.bindTooltip(
+                `<div>
+                     Van 3 stop 11: customer 3, demand 3, window 12:00-14:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7e41d06bb485fdfdd21ad7efdbe2bc36 = L.circleMarker(
+                [40.764114, -73.955666],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_7e41d06bb485fdfdd21ad7efdbe2bc36.bindTooltip(
+                `<div>
+                     Van 3 stop 12: customer 16, demand 4, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16e782601934e0ae4b690d35a21dfa22 = L.circleMarker(
+                [40.737038, -73.981506],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_16e782601934e0ae4b690d35a21dfa22.bindTooltip(
+                `<div>
+                     Van 3 stop 13: customer 29, demand 2, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5e857a1d02290a7f8ef855e2ddb0429b = L.polyline(
+                [[40.7465, -74.0014], [40.73283, -73.981529], [40.762066, -73.972], [40.758144, -73.982048], [40.752174, -73.985924], [40.774921, -73.991188], [40.787125, -73.97348], [40.781811, -73.953926], [40.795307, -73.965408], [40.82209, -73.949921], [40.743149, -73.935791], [40.760429, -73.964378], [40.76664, -73.982719], [40.7465, -74.0014]],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            poly_line_5e857a1d02290a7f8ef855e2ddb0429b.bindTooltip(
+                `<div>
+                     Van 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1bb16652ae64da1b9556049847532128 = L.circleMarker(
+                [40.73283, -73.981529],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_1bb16652ae64da1b9556049847532128.bindTooltip(
+                `<div>
+                     Van 4 stop 1: customer 35, demand 4, window 13:00-15:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd9debbdf076d7b2da18d87d6b751fcf = L.circleMarker(
+                [40.762066, -73.972],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_dd9debbdf076d7b2da18d87d6b751fcf.bindTooltip(
+                `<div>
+                     Van 4 stop 2: customer 48, demand 1, window 13:00-15:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1753c23a38ba13f541d9b857720636b = L.circleMarker(
+                [40.758144, -73.982048],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_a1753c23a38ba13f541d9b857720636b.bindTooltip(
+                `<div>
+                     Van 4 stop 3: customer 39, demand 8, window 13:00-15:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fe6496103567e43f2647d7276fbcffb9 = L.circleMarker(
+                [40.752174, -73.985924],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_fe6496103567e43f2647d7276fbcffb9.bindTooltip(
+                `<div>
+                     Van 4 stop 4: customer 30, demand 5, window 14:00-16:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_57ea21925267c1137e3706a8f71c7248 = L.circleMarker(
+                [40.774921, -73.991188],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_57ea21925267c1137e3706a8f71c7248.bindTooltip(
+                `<div>
+                     Van 4 stop 5: customer 2, demand 6, window 14:00-16:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2803430f1ff142cba7851fb78f2f7057 = L.circleMarker(
+                [40.787125, -73.97348],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_2803430f1ff142cba7851fb78f2f7057.bindTooltip(
+                `<div>
+                     Van 4 stop 6: customer 50, demand 5, window 15:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_923efdb31ef1a8a4a6a5fd000d3f6e14 = L.circleMarker(
+                [40.781811, -73.953926],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_923efdb31ef1a8a4a6a5fd000d3f6e14.bindTooltip(
+                `<div>
+                     Van 4 stop 7: customer 9, demand 4, window 14:00-16:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b9be974b9cbe4b871c6819b5307ed7b = L.circleMarker(
+                [40.795307, -73.965408],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_1b9be974b9cbe4b871c6819b5307ed7b.bindTooltip(
+                `<div>
+                     Van 4 stop 8: customer 14, demand 4, window 14:00-16:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b069b4a39e3c86da570505cf60d292f2 = L.circleMarker(
+                [40.82209, -73.949921],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_b069b4a39e3c86da570505cf60d292f2.bindTooltip(
+                `<div>
+                     Van 4 stop 9: customer 17, demand 4, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fbf2f96a5a02329c53ef47a817f5de9a = L.circleMarker(
+                [40.743149, -73.935791],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_fbf2f96a5a02329c53ef47a817f5de9a.bindTooltip(
+                `<div>
+                     Van 4 stop 10: customer 7, demand 1, window 15:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59a0de7dd0a95871322d9e5dfb90377d = L.circleMarker(
+                [40.760429, -73.964378],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_59a0de7dd0a95871322d9e5dfb90377d.bindTooltip(
+                `<div>
+                     Van 4 stop 11: customer 18, demand 5, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1409fa0fb8ccec7f06035545a0e5357c = L.circleMarker(
+                [40.76664, -73.982719],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_1409fa0fb8ccec7f06035545a0e5357c.bindTooltip(
+                `<div>
+                     Van 4 stop 12: customer 34, demand 1, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_20f600ef748dc4686f2c872579fc1dfc = L.polyline(
+                [[40.7465, -74.0014], [40.747585, -74.007881], [40.730251, -74.007957], [40.717716, -74.000107], [40.723141, -73.995842], [40.756618, -73.974426], [40.759781, -73.981766], [40.763199, -73.985313], [40.758678, -74.000008], [40.734627, -74.007034], [40.714851, -74.015945], [40.7465, -74.0014]],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            poly_line_20f600ef748dc4686f2c872579fc1dfc.bindTooltip(
+                `<div>
+                     Van 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a5b198fc83956f4b8c48b2c3e272147f = L.circleMarker(
+                [40.747585, -74.007881],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_a5b198fc83956f4b8c48b2c3e272147f.bindTooltip(
+                `<div>
+                     Van 5 stop 1: customer 20, demand 4, window 15:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8047a9b94c90857bcb3121e64ee207e8 = L.circleMarker(
+                [40.730251, -74.007957],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_8047a9b94c90857bcb3121e64ee207e8.bindTooltip(
+                `<div>
+                     Van 5 stop 2: customer 19, demand 8, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1bcd21417747f18a0cc6a23a059291d4 = L.circleMarker(
+                [40.717716, -74.000107],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_1bcd21417747f18a0cc6a23a059291d4.bindTooltip(
+                `<div>
+                     Van 5 stop 3: customer 37, demand 1, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0bbfba9694bb53018118a699763890c = L.circleMarker(
+                [40.723141, -73.995842],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_d0bbfba9694bb53018118a699763890c.bindTooltip(
+                `<div>
+                     Van 5 stop 4: customer 43, demand 6, window 14:00-16:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61b3cb6d709ea0d33ff7b6e300c4e071 = L.circleMarker(
+                [40.756618, -73.974426],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_61b3cb6d709ea0d33ff7b6e300c4e071.bindTooltip(
+                `<div>
+                     Van 5 stop 5: customer 13, demand 2, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e01f2905f944a667f9b407382c5388f8 = L.circleMarker(
+                [40.759781, -73.981766],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_e01f2905f944a667f9b407382c5388f8.bindTooltip(
+                `<div>
+                     Van 5 stop 6: customer 8, demand 6, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3394b5d376964f90a460b07797ee2016 = L.circleMarker(
+                [40.763199, -73.985313],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_3394b5d376964f90a460b07797ee2016.bindTooltip(
+                `<div>
+                     Van 5 stop 7: customer 5, demand 5, window 15:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2c053a370d11473e11996f7d6601620 = L.circleMarker(
+                [40.758678, -74.000008],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_d2c053a370d11473e11996f7d6601620.bindTooltip(
+                `<div>
+                     Van 5 stop 8: customer 32, demand 3, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ae708174113f2851a86e87ad107095e = L.circleMarker(
+                [40.734627, -74.007034],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_6ae708174113f2851a86e87ad107095e.bindTooltip(
+                `<div>
+                     Van 5 stop 9: customer 25, demand 6, window 8:00-17:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e64ec0c956aef894dee25b280844df04 = L.circleMarker(
+                [40.714851, -74.015945],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_d293b03f086ceb56bd826b8ebf4c859a);
+        
+    
+            circle_marker_e64ec0c956aef894dee25b280844df04.bindTooltip(
+                `<div>
+                     Van 5 stop 10: customer 49, demand 6, window 16:00-18:00
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
