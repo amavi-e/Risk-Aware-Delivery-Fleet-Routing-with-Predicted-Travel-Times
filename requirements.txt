@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+lightgbm>=4.0
+scikit-learn>=1.2  # required by lightgbm.LGBMRegressor
+deap>=1.4
+matplotlib>=3.8
+folium>=0.15
+kaggle>=1.6        # for the automatic download in scripts/download_data.py
