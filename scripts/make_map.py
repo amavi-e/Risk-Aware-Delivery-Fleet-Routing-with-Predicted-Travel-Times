@@ -1,7 +1,5 @@
 """Rebuilds outputs/routes_map.html from outputs/instance.csv and outputs/results.json,
-without rerunning the GA (takes a second).
-
-    python scripts/make_map.py
+without rerunning the GA.
 """
 import json
 import os

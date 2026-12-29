@@ -1,42 +1,14 @@
 """
-Step 1 of the pipeline: download real NYC yellow-taxi trips, clean them and
-save the sample the model is trained on (data/nyc_taxi_sample.csv).
+Data: yellow_tripdata_2016-03.csv, downloaded manually from Kaggle
+https://www.kaggle.com/datasets/elemento/nyc-yellow-taxi-trip-data
 
-DATA SOURCE
-  Kaggle dataset "NYC Yellow Taxi Trip Data" (elemento)
-  https://www.kaggle.com/datasets/elemento/nyc-yellow-taxi-trip-data
-  It contains the original NYC Taxi & Limousine Commission (TLC) yellow-taxi
-  trip records (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
-  for January 2015 and January-March 2016, *with GPS pickup and drop-off
-  coordinates*. The current files on the TLC / NYC Open Data sites only give
-  taxi-zone numbers, which are too coarse for street-level travel times.
+Cleaning:
+  - keep 3-10 March 2016
+  - keep trips inside the Manhattan box (removes bad GPS points)
+  - keep trips of 1-120 min, over 0.2 km, at 1-60 km/h
+  - take a random sample of 300,000 trips (fixed seed)
 
-  By default the file yellow_tripdata_2016-03.csv is used and the 8 days
-  3-10 March 2016 (Thursday to Thursday) are kept.
-
-OPTION A - automatic download (needs a free Kaggle API token)
-  1. pip install kaggle
-  2. kaggle.com -> click your profile picture -> Settings -> API ->
-     "Create New Token". This downloads kaggle.json.
-  3. Save it as  C:\\Users\\<you>\\.kaggle\\kaggle.json   (Windows)
-             or  ~/.kaggle/kaggle.json                     (macOS / Linux)
-  4. python scripts/download_data.py
-
-OPTION B - manual download (no token)
-  1. Open the Kaggle page above, select yellow_tripdata_2016-03.csv and
-     click Download. Unzip it if it arrives as a .zip.
-  2. python scripts/download_data.py --csv "path/to/yellow_tripdata_2016-03.csv"
-
-CLEANING (src/data_prep.clean_trips)
-  - keep only the chosen week
-  - pickup and drop-off inside the Manhattan box (lat 40.70-40.88, lon -74.02 to -73.905),
-    which removes 0,0 and other bad GPS points
-  - duration 1-120 minutes, straight-line distance > 0.2 km, average speed 1-60 km/h
-  - random sample of 300,000 trips (fixed seed, so it is reproducible)
-  The last two days of the week become the ML test set, the day before them
-  the calibration set, and the earlier days the training set.
-
-Then run step 2:  python run_all.py
+sample used to train the model (data/nyc_taxi_sample.csv).
 """
 import argparse
 import glob
